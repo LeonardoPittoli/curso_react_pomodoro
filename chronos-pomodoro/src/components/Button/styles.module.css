@@ -1,0 +1,35 @@
+.button {
+  background-color: transparent;
+  color: var(--primary);  
+  display: flex;
+  align-items: center;
+  border: none;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.04s ease-in-out;  
+  min-width: 3.2rem;
+}
+
+.button svg {
+  width: 3.2rem;
+  height: 3.2rem;
+}
+
+.button:hover {
+  color: var(--primary-light);
+}
+
+.play {
+  background-color: transparent;
+  color: var(--primary); 
+}
+
+.stop {
+  background-color: transparent;
+  color: var(--text-over-error); 
+}
+
+.skip {
+  background-color: transparent;
+  color: var(--text-over-info);
+}

@@ -1,0 +1,4 @@
+.countdown {
+  font-size: clamp(8rem, 27vw, 16rem);
+  text-align: center;
+}
