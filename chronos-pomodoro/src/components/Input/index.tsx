@@ -3,7 +3,7 @@ import styles from './styles.module.css';
 type InputProps = {
   id: string;
   labelText: string;
-} & React.InputHTMLAttributes<HTMLInputElement>;
+} & React.ComponentProps<'input'>;
 
 export function Input({ id, type, labelText, ...rest }: InputProps) {
   return (
